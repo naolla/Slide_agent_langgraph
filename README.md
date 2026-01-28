@@ -1,6 +1,6 @@
 # AI-Powered Slide Generation Tool
 
-This project provides a Python-based tool for generating and manipulating Microsoft PowerPoint (PPTX) files using AI. It's designed to be used with LangChain to allow large language models to create, read, and edit slides.
+This project provides a Python-based tool for generating and manipulating Microsoft PowerPoint (PPTX) files using AI. It's designed to be used with LangGraph to allow large language models to create, read, and edit slides.
 
 ## Installation
 
